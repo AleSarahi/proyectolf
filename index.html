@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador de Contraseñas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <svg class="shield-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <h1>Validador de Contraseñas</h1>
+            </div>
+
+            <div class="input-section">
+                <label for="password">Ingrese su contraseña:</label>
+                <input 
+                    type="text" 
+                    id="password" 
+                    placeholder="Ejemplo: Pass#wor2d"
+                    autocomplete="off"
+                >
+            </div>
+
+            <div id="tokenized-section" class="tokenized-section hidden">
+                <p class="tokenized-label">Contraseña tokenizada:</p>
+                <p id="tokenized-value" class="tokenized-value"></p>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <div class="result-content">
+                    <svg id="result-icon" class="result-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    <div class="result-text">
+                        <h3 id="result-category" class="result-category"></h3>
+                        <p id="result-message" class="result-message"></p>
+                        <div id="strength-bar" class="strength-bar">
+                            <div class="strength-segment"></div>
+                            <div class="strength-segment"></div>
+                            <div class="strength-segment"></div>
+                            <div class="strength-segment"></div>
+                            <div class="strength-segment"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
